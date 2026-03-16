@@ -3,3 +3,6 @@ jupyter
 seaborn
 matplotlib
 scikit-learn
+numpy
+fastapi
+uvicorn
