@@ -1,0 +1,5 @@
+pandas
+jupyter
+seaborn
+matplotlib
+scikit-learn
